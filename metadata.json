@@ -1,0 +1,6 @@
+{
+  "name": "StockFlow",
+  "description": "Gestión de inventarios para importaciones y predicción logística con cálculo integral y ecuaciones diferenciales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

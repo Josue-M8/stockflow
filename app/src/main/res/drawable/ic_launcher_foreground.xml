@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="0"
+        android:translateY="0">
+        <!-- Isometric Cargo Box Base (Dark Charcoal / Black) -->
+        <path
+            android:fillColor="#1C1B1F"
+            android:pathData="M54,26 L78,38 L54,50 L30,38 Z" />
+        <path
+            android:fillColor="#2B2930"
+            android:pathData="M30,38 L54,50 L54,76 L30,64 Z" />
+        <path
+            android:fillColor="#141218"
+            android:pathData="M54,50 L78,38 L78,64 L54,76 Z" />
+
+        <!-- Box tape / seal (Warm Orange) -->
+        <path
+            android:fillColor="#FF7043"
+            android:pathData="M50,28 L58,32 L58,48 L50,44 Z" />
+        <path
+            android:fillColor="#F4511E"
+            android:pathData="M50,44 L58,48 L58,74 L50,70 Z" />
+
+        <!-- Integral / Differential Prediction Curve Overlay (Mint Green) -->
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#26A69A"
+            android:strokeWidth="5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M27,62 Q 42,42 54,58 T 81,32" />
+
+        <!-- Trend Arrow Head (Mint Green) -->
+        <path
+            android:fillColor="#26A69A"
+            android:pathData="M73,30 L83,30 L83,40 Z" />
+
+        <!-- Critical safety stock indicator dot (Warm Orange) -->
+        <path
+            android:fillColor="#FF7043"
+            android:pathData="M54,58 m -3.5,0 a 3.5,3.5 0 1,0 7,0 a 3.5,3.5 0 1,0 -7,0" />
+    </group>
+</vector>
